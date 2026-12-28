@@ -1,0 +1,59 @@
+Cod Cltr Main;Libellé;Responsabilité
+INR1e;Problème d'accès PBO;Cause BYTEL
+INR1f;Problème d'accès PM;Cause BYTEL
+INR2e;Problème d'accès au PM;Cause BYTEL
+INR2f;Nécessite 2 techniciens à la prochaine intervention.;Cause BYTEL
+INR4b;Besoin nacelle pour la prochaine intervention;Cause BYTEL
+SNR1a;Nécessite de refaire le raccordement ( pas de complexité 1 Technicien sans nacelle);Cause BYTEL
+SNR1b;Repeteur abonné HS;Cause BYTEL
+SNR1d;Intervention sans client -Besoin de prendre un rdv avec le client ( accèder au domicile abonné).;Cause BYTEL
+SNR3l;Défaut de signal PM ( Pas de signal /defaut d'alignement);Cause BYTEL
+SNR4b;Défaut localisé chez le client - Box non changée pendant l'intervention;Cause BYTEL
+SNR4c;Défaut de provisioning équipement;Cause BYTEL
+SNR4d;Equipement(s) non réceptionné(s);Cause BYTEL
+SNR4f;Erreur de commande - mauvais PM;Cause BYTEL
+SNR4g;Défaut lié à une erreur de commande - Erreur PTO;Cause BYTEL
+SNR4j;Télévision/Téléphone KO;Cause BYTEL
+SNR5c;Autorisation de voirie à obtenir;Cause BYTEL
+PLA1a;Planification impossible - client injoignable;Cause BYTEL
+PLA1b;Planification impossible - aucun créneau ne convient;Cause BYTEL
+PLA1c;Planification impossible - abonné rétabli;Cause BYTEL
+PLA4a;Annulation Bouygues Telecom;Cause BYTEL
+PLA4b;Planification impossible - Equipement(s) non envoyé(s);Cause BYTEL
+PLA4c;Planification impossible - Route optique non reçue;Cause BYTEL
+INR1a;Client Absent, nécessite d'intervention chez lui;Cause client
+INR1b;Refus d'intervention du client;Cause client
+INR1c;Refus travaux client;Cause client
+INR1d;Refus de participer aux frais d'installation;Cause client
+SNR1e;Travaux à la charge du client;Cause client
+PLA1d;Planification impossible - refus d'intervention du client;Cause client
+PLA1e;Planification impossible - Client plus interessé par l'offre;Cause client
+PLA1f;Planification impossible - Client ne veut pas participer aux frais d'installation (avant RDV);Cause client
+INR2b;Technicien absent au rendez-vous;Cause installateur
+INR2c;Le technicien ne dispose pas du matériel nécessaire;Cause installateur
+INR2d;Intervention sans client - Cable abonné non identifié;Cause installateur
+SNR4h;Droit de retrait technicien;Cause installateur
+INR3c;Technicien opérateur tiers absent au rendez-vous;Cause OI
+SNR2a;PM vandalisé - Remise en état attendu;Cause OI
+SNR3f;Déclenchement OI - ROP erronée SI/Terrain;Cause OI
+SNR3g;Déclenchement OI - ROP occupé par une autre personne;Cause OI
+SNR3h;PBO vandalisé;Cause OI
+SNR3i;Déclenchement OI- Affaiblissement du lien PM-PBO ( plus de 3 dB);Cause OI
+SNR3j;Déclenchement OI - lien PM-PBO HS;Cause OI
+SNR3k;Défaut OI - hotline injoignable;Cause OI
+SNR4e;Module BYTEL saturé;Cause OI
+SNR4i;Rogue identifié sur un autre PM de l'arbre PON;Cause OI
+RET1a;Equipement mal branché, correction effectuée;OK
+RET1b;Reparation cable PBO-PTO/ Reprise PTO;OK
+RET1c;SWAP ONT effectué par le technicien;OK
+RET3d;Soudure PBO;OK
+RET4a;Aucun défaut constaté;OK
+RET4c;Défaut réparé chez le client - Changement de box;OK
+RET4d;Défaut réparé chez le client - box flashée;OK
+RET4e;Reset des equipements abonnés à traiter le probleme;OK
+RET4f;Changement de la Jarretière Abonné;OK
+RET4g;Changement de jarretière au PM;OK
+RET4h;Provisionning des équipements effectué;OK
+RET4i;Résolu suite intervention lié à un problème de rogue;OK
+RET4j;Service Rétabli chez le client suite défaut de service Bouygues;OK
+RET5a;Déplacement PTO effectué chez l'abonné;OK
