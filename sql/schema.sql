@@ -1,10 +1,10 @@
 -- =====================================================================
--- MIG Dashboard — schéma MySQL 8 (identique à backend/models.py, V4.22)
+-- MIG Dashboard — schéma MySQL 8
 --
 -- Base NEUVE uniquement. Sur la base existante, les tables sont déjà là :
 -- IF NOT EXISTS les laisse intactes, sans rien modifier.
 -- Toutes les dates techniques (created_at, imported_at…) sont en UTC.
--- Le compte admin n'est pas créé ici (voir docs/GUIDE_MIGRATION_PHP.md).
+-- Le compte admin n'est pas créé ici (voir bin/installer.php).
 -- =====================================================================
 SET NAMES utf8mb4;
 

@@ -1,0 +1,23 @@
+/* Ajouts propres à la version PHP / HTML / JS */
+.summary-note { font-size: 0.75rem; color: var(--text-muted); margin-top: 0.2rem; }
+.suivi-outils { margin-bottom: 0.75rem; display: flex; gap: 0.75rem; align-items: center; flex-wrap: wrap; }
+.suivi-filtre { padding: 0.55rem 0.85rem; border: 1px solid var(--border); border-radius: 6px; font-size: 0.9rem; min-width: min(280px, 100%); background: var(--panel); }
+.suivi-note { font-size: 0.8rem; color: var(--text-muted); }
+.users-scroll { overflow-x: auto; }
+.zh4-row-actions--api { margin-top: 6px; }
+.zhapi-statut { font-weight: 700; color: #915c00; }
+.zhapi-statut--publiee { color: #167342; }
+.zhapi-actions { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 12px; }
+
+/* Fenêtres plus hautes que l'écran : elles défilent, le bouton reste atteignable. */
+.modal-backdrop { overflow-y: auto; padding: 1rem; }
+.modal-card { margin: auto; }
+
+/* Aides : sur petit écran, la bulle occupe la largeur sans élargir la page. */
+@media (max-width: 700px) {
+  .infotip { position: static; }
+  .infotip-bubble { left: 1rem; right: 1rem; width: auto; max-width: none; transform: none; }
+}
+
+/* « btn-link » était blanc (ancien bandeau bleu) : lisible sur fond clair. */
+.btn-link, .btn-link:hover { background: transparent; border-color: transparent; color: var(--brand); text-decoration: underline; width: auto; justify-self: start; }

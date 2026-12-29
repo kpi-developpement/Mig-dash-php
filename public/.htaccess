@@ -1,0 +1,37 @@
+Options -Indexes
+DirectoryIndex index.html
+
+# Si PHP tourne en module Apache (sinon : .user.ini).
+<IfModule mod_php7.c>
+    php_value upload_max_filesize 100M
+    php_value post_max_size 110M
+    php_value memory_limit 1024M
+    php_value max_execution_time 600
+</IfModule>
+<IfModule mod_php.c>
+    php_value upload_max_filesize 100M
+    php_value post_max_size 110M
+    php_value memory_limit 1024M
+    php_value max_execution_time 600
+</IfModule>
+
+# Transmet la connexion à PHP (Apache la retire en mode CGI / FPM).
+<IfModule mod_setenvif.c>
+    SetEnvIf Authorization "(.+)" HTTP_AUTHORIZATION=$1
+</IfModule>
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    # Interdit les fichiers cachés (.user.ini, .htaccess).
+    RewriteRule (^|/)\. - [F]
+    RewriteRule ^api/ api.php [L]
+</IfModule>
+
+<IfModule mod_headers.c>
+    Header set X-Content-Type-Options "nosniff"
+    Header set X-Frame-Options "SAMEORIGIN"
+    # Le navigateur vérifie la version des fichiers : une mise à jour est vue tout de suite.
+    <FilesMatch "\.(html|js|css)$">
+        Header set Cache-Control "no-cache"
+    </FilesMatch>
+</IfModule>

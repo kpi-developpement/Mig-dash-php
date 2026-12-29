@@ -1,9 +1,9 @@
 # Base de données MySQL — MIG Dashboard
 
 MySQL 8, `utf8mb4`, moteur InnoDB. 21 tables fixes, plus une table `zdyn_<slot>` par fichier libre importé.
-Le détail de chaque colonne (type, clés, commentaire) est dans [`schema.sql`](schema.sql).
+Le détail de chaque colonne (type, clés, commentaire) est dans [`sql/schema.sql`](../sql/schema.sql).
 
-La base ne dépend pas du langage : une version PHP utilise **les mêmes tables et les mêmes données**, sans migration.
+L'application PHP utilise **les mêmes tables et les mêmes données** que l'ancienne version Python, sans migration.
 
 ## 1. Tables par rôle
 
@@ -94,7 +94,7 @@ mysql -u root -p -e "CREATE DATABASE mig_dashboard CHARACTER SET utf8mb4"
 ```
 
 ```bash
-mysql -u root -p mig_dashboard < docs/schema.sql
+mysql -u root -p mig_dashboard < sql/schema.sql
 ```
 
 Sauvegarde de la base existante, à faire avant toute bascule :

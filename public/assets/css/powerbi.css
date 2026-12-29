@@ -1,0 +1,164 @@
+/* POWERBI_FORCE_FULL_WIDTH */
+
+/*
+ * Quand la page contient l'iframe Power BI,
+ * supprimer les limitations max-width des conteneurs parents.
+ */
+body:has(iframe[src*="app.powerbi.com"]) #app {
+    width: 100% !important;
+    max-width: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+body:has(iframe[src*="app.powerbi.com"])
+div:has(iframe[src*="app.powerbi.com"]) {
+    width: 100% !important;
+    max-width: none !important;
+}
+
+/* L'iframe sort du conteneur centré et utilise presque tout l'écran */
+iframe[src*="app.powerbi.com"] {
+    display: block !important;
+
+    width: calc(100vw - 24px) !important;
+    max-width: none !important;
+
+    height: calc(100vh - 100px) !important;
+    min-height: 900px !important;
+
+    position: relative !important;
+    left: 50% !important;
+    transform: translateX(-50%) !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+    border: 0 !important;
+}
+
+/* =========================================================
+   POWER BI - PAGE / CADRE BLANC PLEINE LARGEUR
+   ========================================================= */
+
+body:has(iframe[src*="app.powerbi.com"]) {
+    margin: 0 !important;
+    padding: 0 !important;
+    overflow-x: hidden !important;
+}
+
+/* Enlève la limitation globale de largeur de la page Power BI */
+body:has(iframe[src*="app.powerbi.com"]) main,
+body:has(iframe[src*="app.powerbi.com"]) .main,
+body:has(iframe[src*="app.powerbi.com"]) .main-content,
+body:has(iframe[src*="app.powerbi.com"]) .content,
+body:has(iframe[src*="app.powerbi.com"]) .page-content,
+body:has(iframe[src*="app.powerbi.com"]) .container {
+    width: 100% !important;
+    max-width: none !important;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+}
+
+/*
+ * Tous les conteneurs qui entourent réellement le rapport
+ * peuvent occuper toute la largeur disponible.
+ */
+body:has(iframe[src*="app.powerbi.com"])
+div:has(iframe[src*="app.powerbi.com"]) {
+    max-width: none !important;
+}
+
+/*
+ * Le grand cadre blanc sort du conteneur central de l'application
+ * et prend quasiment toute la largeur de l'écran.
+ */
+body:has(iframe[src*="app.powerbi.com"])
+main:has(iframe[src*="app.powerbi.com"]) {
+    width: 100vw !important;
+    max-width: 100vw !important;
+
+    margin-left: calc(50% - 50vw) !important;
+    margin-right: calc(50% - 50vw) !important;
+
+    padding-left: 8px !important;
+    padding-right: 8px !important;
+}
+
+/* Power BI lui-même reste à 100 % du cadre */
+iframe[src*="app.powerbi.com"] {
+    width: 100% !important;
+    max-width: none !important;
+    left: auto !important;
+    transform: none !important;
+}
+
+/* =========================================================
+   POWER BI - CONTENU TAILLE NORMALE DANS CADRE PLEINE LARGEUR
+   ========================================================= */
+
+iframe[src*="app.powerbi.com"] {
+    width: calc(100% - 40px) !important;
+    max-width: 1800px !important;
+
+    height: 780px !important;
+    min-height: 780px !important;
+
+    display: block !important;
+
+    margin-left: auto !important;
+    margin-right: auto !important;
+
+    left: auto !important;
+    transform: none !important;
+
+    border: 0 !important;
+}
+
+/* POWER BI - DIMENSIONS FINALES */
+iframe[src*="app.powerbi.com"] {
+    width: calc(100% - 30px) !important;
+    max-width: 1600px !important;
+
+    height: 1100px !important;
+    min-height: 1100px !important;
+    max-height: none !important;
+
+    display: block !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+
+    border: 0 !important;
+}
+
+/* POWER BI - AFFICHAGE HORIZONTAL LARGE */
+iframe[src*="app.powerbi.com"] {
+    width: calc(100% - 40px) !important;
+    max-width: 1850px !important;
+
+    height: 1100px !important;
+    min-height: 1100px !important;
+
+    display: block !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+
+    left: auto !important;
+    transform: none !important;
+    border: 0 !important;
+}
+
+/* POWER BI - LARGEUR MAXIMALE RESPONSIVE */
+iframe[src*="app.powerbi.com"] {
+    width: calc(100% - 20px) !important;
+    max-width: none !important;
+
+    height: 1100px !important;
+    min-height: 1100px !important;
+
+    display: block !important;
+    margin: 0 auto !important;
+
+    left: auto !important;
+    transform: none !important;
+    border: 0 !important;
+}

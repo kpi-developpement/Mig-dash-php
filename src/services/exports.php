@@ -274,8 +274,8 @@ function export_chef(array $d): string
         $f->ecrire("I$debut:I$fin", fraction($bloc['ponderation']), ['format' => PCT, 'gras' => true]);
         $f->ecrire("K$debut:K$fin", $bloc['montant'], ['format' => NUM]);
     }
-    $somme($l++, $groupes['racc']);
     $bandeau(3, $l, 'RACC');
+    $somme($l++, $groupes['racc']);
     $debut = $l;
     $l = $motifs($l, $groupes['racc_motifs']);
     $bandeau($debut, $l, 'Taux racc graph // Motif Ko Crinstall // % du taux de chaque motif KO sans compter les vides');

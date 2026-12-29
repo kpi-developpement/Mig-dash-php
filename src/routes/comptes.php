@@ -244,6 +244,10 @@ return [
         }
         $c = corps_json();
         $nouveauRole = champ($c, 'role', 'texte');
+        if ($nouveauRole !== null && $nouveauRole !== $acteur['role'] && (string) $acteur['id'] === $id) {
+            // Sinon le seul administrateur peut se retirer l'administration sans retour possible.
+            throw new ErreurHttp(400, 'Impossible de changer son propre rôle');
+        }
         $depts = champ($c, 'departements', 'entiers');
         $modules = champ($c, 'modules', 'textes');
         $droits = champ($c, 'droits', 'textes');

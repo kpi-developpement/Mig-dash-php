@@ -1,0 +1,12 @@
+# Utile seulement si le dossier entier est posé dans htdocs / www.
+# L'idéal reste de faire pointer le site directement sur « public ».
+Options -Indexes
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteRule ^public/ - [L]
+    RewriteRule ^(.*)$ public/$1 [L]
+</IfModule>
+# Sans mod_rewrite, rien n'est servi : .env et le code restent protégés.
+<IfModule !mod_rewrite.c>
+    Require all denied
+</IfModule>
